@@ -10,9 +10,9 @@ I’m exploring where AI agents can save analysts time and where a person needs 
 
 | Project | What I worked on |
 | --- | --- |
-| AI-enabled SIEM | Combined machine learning detections with an LLM analyst that retrieves threat context and drafts incident summaries. Response actions require human approval. |
-| ARTEX integration | Connected a Docker deployment of ARTEX to NVIDIA-hosted models through an OpenAI-compatible API and evaluated the reports during authorized assessments. |
-| ReconAI · in development | Building a LangGraph agent to organize asset observations and keep assessment workflows within an approved scope. |
+| [AI-enabled SIEM](https://github.com/else715/ai-siem-analyst) | Combined machine learning detections with an LLM analyst that retrieves threat context and drafts incident summaries. Response actions require human approval. |
+| [ARTEX integration](https://github.com/else715/artex-integration) | Connected a Docker deployment of ARTEX to NVIDIA-hosted models through an OpenAI-compatible API and evaluated the reports during authorized assessments. |
+| [ReconAI](https://github.com/else715/reconai) · in development | Building a LangGraph agent to organize asset observations and keep assessment workflows within an approved scope. |
 
 ## More projects
 
