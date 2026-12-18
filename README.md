@@ -1,23 +1,31 @@
-
 # Manojkumar Gurram
 
-Security Analyst focused on vulnerability assessment, application security, and practical security tooling. I build projects that make security workflows easier to inspect, explain, and improve.
+**Security Analyst at TraceNetwork** · Hyderabad, India · [LinkedIn](https://www.linkedin.com/in/manoj-kumar-gurram-05166b255/)
 
-## Focus areas
+I assess web applications, APIs and networks. I explain what a finding means, prioritize fixes and verify that the issue is resolved. Before joining TraceNetwork, I investigated alerts and tuned detection rules at Chaitanya Cyber Strix.
 
-- Vulnerability assessment and penetration testing (VAPT)
-- Application security and security automation
-- Explainable machine learning for threat detection
+## AI for security analysis
 
-## Selected projects
+I’m exploring where AI agents can save analysts time and where a person needs to review the evidence.
 
-- [WebSentinel](https://github.com/else715/websentinel-vapt-framework) — workspace for authorized web application assessments.
-- [NeuralGuard](https://github.com/else715/NeuralGuard) — network intrusion detection prototype using Kafka and machine learning.
-- [Intune](https://github.com/else715/INTUNE-AI-MUSIC-COMPOSITION) — LSTM-based piano melody generation experiment.
-- [Portfolio](https://github.com/else715/manojkumar.github.io) — background, projects, and research.
+| Project | What I worked on |
+| --- | --- |
+| AI-enabled SIEM | Combined machine learning detections with an LLM analyst that retrieves threat context and drafts incident summaries. Response actions require human approval. |
+| ARTEX integration | Connected a Docker deployment of ARTEX to NVIDIA-hosted models through an OpenAI-compatible API and evaluated the reports during authorized assessments. |
+| ReconAI · in development | Building a LangGraph agent to organize asset observations and keep assessment workflows within an approved scope. |
 
-## Technology
+## More projects
 
-Python · Java · Flask · machine learning · application security
+- [NeuralGuard](https://github.com/else715/NeuralGuard) tracks network activity using Kafka and machine learning.
+- [WebSentinel](https://github.com/else715/websentinel-vapt-framework) organizes scope, findings and reports for authorized web assessments.
+- [Intune](https://github.com/else715/INTUNE-AI-MUSIC-COMPOSITION) explores how an LSTM can generate piano melodies.
 
-See the [repositories](https://github.com/else715?tab=repositories) for more work.
+## Tools I work with
+
+**AI and automation** · Python, LangGraph, NVIDIA NIM, Ollama, Docker  
+**Security analysis** · Splunk, Elasticsearch, Kibana, Burp Suite, Wireshark  
+**Risk and reporting** · OWASP Top 10, MITRE ATT&CK, CWE, CVSS, ISO 27001
+
+B.Tech in Computer Science and Engineering (Cyber Security) · Sreenidhi Institute of Science and Technology, 2025
+
+[Portfolio source](https://github.com/else715/manojkumar.github.io) · [All repositories](https://github.com/else715?tab=repositories)
